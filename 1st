@@ -1,0 +1,49 @@
+#include<iostream>
+using namespace std;
+int main(){
+//prompting size of ARRAY
+	int size;
+	cout<<"Enter the SIZE of Array : "<<endl;
+	cin>>size;
+	int num[size];
+	cout<<"---------------------------------------------------------------------"<<endl;
+//getting values of array
+	for(int i=0;i<=size-1;i++)
+	{ 
+	cout<<"Enter VALUES of Array : "<<endl;
+	cin>>num[i];
+	}
+// prompting choice	
+cout<<"What do you want to find in array : \n 1.smallest \n 2. largest"<<endl;
+	int choice;
+	cin>>choice;
+	if(choice=1)
+{	
+// checking for smallest	
+	int j=0,smallest=INT_MAX;
+	for(int j=0;j<=size-1;j++)
+{	if(num[j]< smallest)
+	{
+	 smallest=num[j];	
+	}
+}
+	cout<<"Smallest in Array is : "<<smallest<<endl;
+}
+	
+else {
+	
+//check for largest	
+	int large=INT_MIN;
+	for(int j=0;j<+size-1;j++)
+	{
+		if(num[j]>large)
+		large=num[j];
+		
+	}
+	cout<<"Largest in Array is : "<<large<<endl;}
+	
+	
+
+	
+	return 0;
+}
